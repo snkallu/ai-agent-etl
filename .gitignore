@@ -1,0 +1,20 @@
+Databricks notebook checkpoints
+.ipynb_checkpoints/ *.pyc pycache/
+
+Spark/Delta temporary files
+_delta_log/ _spark_metadata/ *.parquet *.delta
+
+Python virtual environments
+venv/ env/ .venv/
+
+IDE settings
+.vscode/ .idea/ *.swp *.swo
+
+OS files
+.DS_Store Thumbs.db
+
+Logs
+*.log
+
+Temporary files
+tmp/ temp/ *.tmp
